@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pencereönü | Beş masalı mahalle kafesi (örnek çalışma)</title>
+<meta name="description" content="Pencereönü, kurgusal bir butik kafe için Synasit'in hazırladığı tek sayfalık örnek tanıtım sitesidir.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f9c440">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f9c440'/%3E%3Cpath d='M8 6h16v20H8zM16 6v20M8 14h16' fill='none' stroke='%23113b2c' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+
+<!-- Tekrar kullanılan çizimler -->
+<svg width="0" height="0" class="semboller" aria-hidden="true">
+  <symbol id="cicek" viewBox="-12 -12 24 24" overflow="visible">
+    <circle cy="-6" r="5.4"/><circle cx="5.7" cy="-1.9" r="5.4"/><circle cx="3.5" cy="4.9" r="5.4"/><circle cx="-3.5" cy="4.9" r="5.4"/><circle cx="-5.7" cy="-1.9" r="5.4"/>
+    <circle r="2.2" fill="#fff" fill-opacity=".75"/>
+  </symbol>
+  <symbol id="demet" viewBox="-40 -40 80 80" overflow="visible">
+    <g fill="var(--koyu-yaprak)"><use href="#cicek" x="-34" y="-12" width="24" height="24"/><use href="#cicek" x="12" y="-14" width="24" height="24"/><use href="#cicek" x="-10" y="6" width="24" height="24"/></g>
+    <g fill="var(--acik-yaprak)"><use href="#cicek" x="-26" y="-30" width="26" height="26"/><use href="#cicek" x="2" y="-32" width="26" height="26"/><use href="#cicek" x="-14" y="-14" width="28" height="28"/><use href="#cicek" x="-28" y="2" width="22" height="22"/><use href="#cicek" x="9" y="1" width="23" height="23"/></g>
+  </symbol>
+  <symbol id="yaprak" viewBox="-30 -30 60 60" overflow="visible">
+    <g fill="#2c7a4b"><circle cx="-15" cy="6" r="12"/><circle cx="-14" cy="-9" r="12"/><circle cy="-16" r="12"/><circle cx="14" cy="-9" r="12"/><circle cx="15" cy="6" r="12"/><circle r="15"/></g>
+    <path d="M-14 4C-15-14 15-14 14 4" fill="none" stroke="#1b5a37" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="sardunya" viewBox="0 0 160 150" overflow="visible">
+    <g fill="none" stroke="#2c7a4b" stroke-width="5" stroke-linecap="round"><path d="M76 150C72 110 50 90 42 52M82 150C84 100 88 70 92 30M88 150C96 120 116 100 126 72"/></g>
+    <use href="#yaprak" x="4" y="84" width="60" height="60"/><use href="#yaprak" x="98" y="88" width="60" height="60"/><use href="#yaprak" x="34" y="66" width="56" height="56"/><use href="#yaprak" x="74" y="70" width="60" height="60"/><use href="#yaprak" x="50" y="100" width="62" height="62"/>
+    <use href="#demet" x="2" y="8" width="80" height="80"/><use href="#demet" x="52" y="-16" width="84" height="84"/><use href="#demet" x="94" y="38" width="66" height="66"/>
+  </symbol>
+  <symbol id="teneke" viewBox="0 0 110 130" overflow="visible">
+    <path d="M4 8h102v116q0 6-6 6H10q-6 0-6-6z" fill="var(--teneke)"/>
+    <path d="M84 8h22v116q0 6-6 6H84z" fill="#000" fill-opacity=".12"/>
+    <rect y="2" width="110" height="11" rx="4" fill="#d9dcd4"/><rect x="4" y="119" width="102" height="5" fill="#000" fill-opacity=".14"/>
+    <rect x="16" y="32" width="78" height="66" rx="33" fill="#fffdf6"/>
+    <path d="M32 76C46 72 62 62 76 48" fill="none" stroke="#113b2c" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#113b2c"><ellipse cx="42" cy="62" rx="10" ry="4" transform="rotate(35 42 62)"/><ellipse cx="57" cy="52" rx="10" ry="4" transform="rotate(35 57 52)"/><ellipse cx="68" cy="66" rx="10" ry="4" transform="rotate(10 68 66)"/></g>
+    <ellipse cx="51" cy="80" rx="7" ry="9" fill="#7c8f2a" transform="rotate(-20 51 80)"/>
+  </symbol>
+  <symbol id="cay" viewBox="0 0 80 110" overflow="visible">
+    <ellipse cx="40" cy="103" rx="38" ry="6" fill="#c9203f"/><ellipse cx="40" cy="100" rx="26" ry="3.5" fill="#fff" fill-opacity=".5"/>
+    <path d="M18 12C20 40 30 46 26 66 23 82 24 98 32 99h16c8-1 9-17 6-33C50 46 60 40 62 12z" fill="#fff" fill-opacity=".7"/>
+    <path d="M20 26C23 44 32 48 28.500 67 26 82 27 95 33 96h14c6-1 7-14 4.500-29C48 48 57 44 60 26z" fill="#b5371b"/>
+    <path d="M27 32c3 12 8 16 7 26" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="kepenk" viewBox="0 0 160 560" overflow="visible">
+    <rect width="160" height="560" rx="4" fill="var(--kepenk)"/>
+    <g fill="var(--kepenk-golge)"><rect x="18" y="20" width="124" height="246" rx="3"/><rect x="18" y="292" width="124" height="248" rx="3"/></g>
+    <g stroke="var(--kepenk-cita)" stroke-width="13"><path d="M22 36h116M22 58h116M22 80h116M22 102h116M22 124h116M22 146h116M22 168h116M22 190h116M22 212h116M22 234h116M22 254h116M22 308h116M22 330h116M22 352h116M22 374h116M22 396h116M22 418h116M22 440h116M22 462h116M22 484h116M22 506h116M22 527h116"/></g>
+  </symbol>
+  <symbol id="iceri" viewBox="0 0 440 560">
+    <rect width="440" height="560" fill="var(--ic-duvar)"/>
+    <rect y="400" width="440" height="160" fill="var(--ic-alt)"/>
+    <!-- raf -->
+    <rect x="236" y="286" width="190" height="10" fill="#7a3d22"/>
+    <g><rect x="250" y="240" width="34" height="46" rx="5" fill="#fffdf6"/><rect x="250" y="236" width="34" height="9" rx="3" fill="#7a3d22"/><rect x="255" y="258" width="24" height="16" fill="#f9c440"/>
+      <rect x="292" y="250" width="30" height="36" rx="5" fill="#2f6f8f"/><rect x="292" y="246" width="30" height="8" rx="3" fill="#7a3d22"/>
+      <path d="M334 262h30v12q0 12-12 12h-6q-12 0-12-12z" fill="#fffdf6"/><path d="M336 240h26v10q0 11-11 11h-4q-11 0-11-11z" fill="#c9203f"/>
+      <path d="M378 262h30v12q0 12-12 12h-6q-12 0-12-12z" fill="#f9c440"/></g>
+    <!-- tablo -->
+    <rect x="44" y="222" width="106" height="82" fill="#fffdf6"/><rect x="53" y="231" width="88" height="64" fill="#a8d5d8"/><path d="M53 295v-18l24-20 20 16 16-12 28 22v12z" fill="#2c7a4b"/><circle cx="118" cy="248" r="8" fill="#f9c440"/>
+    <!-- lamba -->
+    <path d="M330 0v66" stroke="#113b2c" stroke-width="4"/><path d="M290 112 312 66h36l22 46z" fill="#113b2c"/><ellipse cx="330" cy="113" rx="22" ry="10" fill="#fff3bf"/>
+    <path d="M290 114h80l74 446H210z" fill="#fff0a8" style="opacity:var(--isik)"/>
+    <!-- masa -->
+    <rect x="232" y="470" width="196" height="14" rx="5" fill="#fffdf6"/><path d="M330 484v76" stroke="#fffdf6" stroke-width="14"/>
+    <path d="M268 430h52v18q0 22-22 22h-8q-22 0-22-22z" fill="#fffdf6"/><path d="M320 438q20-2 16 12-4 10-20 8" fill="none" stroke="#fffdf6" stroke-width="6"/><rect x="268" y="430" width="52" height="7" rx="3" fill="#5b2a17"/>
+    <path d="M362 470h40l6-16h-52z" fill="#2f6f8f"/><circle cx="374" cy="446" r="13" fill="#c97a2b"/><circle cx="392" cy="444" r="13" fill="#dd9440"/>
+  </symbol>
+  <symbol id="kedi" viewBox="-70 -190 170 190" overflow="visible">
+    <path d="M40-12C88-4 104-34 84-68" fill="none" stroke="#1d2a2a" stroke-width="17" stroke-linecap="round"/>
+    <path d="M-52 0C-62-60-40-112 0-112S62-60 52 0z" fill="#1d2a2a"/>
+    <path d="M-40-132-38-184-10-158h20l28-26 2 52z" fill="#1d2a2a" stroke="#1d2a2a" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cy="-126" rx="44" ry="37" fill="#1d2a2a"/>
+    <path d="M-22-92C-28-60-16-38 0-38S28-60 22-92Q0-78-22-92z" fill="#fffdf6"/>
+    <ellipse cx="-20" cy="-4" rx="17" ry="9" fill="#fffdf6"/><ellipse cx="20" cy="-4" rx="17" ry="9" fill="#fffdf6"/>
+    <g fill="#f9c440"><ellipse cx="-17" cy="-130" rx="9" ry="10"/><ellipse cx="17" cy="-130" rx="9" ry="10"/></g>
+    <g fill="#1d2a2a"><ellipse cx="-16" cy="-130" rx="3" ry="8"/><ellipse cx="18" cy="-130" rx="3" ry="8"/></g>
+    <path d="M-5-116H5L0-110z" fill="#f29a94"/>
+  </symbol>
+  <symbol id="cerceve" viewBox="0 0 440 560" overflow="visible">
+    <path d="M30 330 190 170h50L30 400zM280 200 410 60v34L300 214z" fill="#fff" fill-opacity=".16"/>
+    <path d="M0 0h440v560H0z M220 0v560 M0 180h440" fill="none" stroke="#fffdf6" stroke-width="16"/>
+    <circle cx="207" cy="380" r="5" fill="#b98a1d"/>
+  </symbol>
+</svg>
+
+<p class="not">Örnek çalışma, kurgusal işletme · Synasit</p>
+
+<header class="ust">
+  <a class="marka" href="#giris">Pencereönü</a>
+  <nav aria-label="Sayfa bölümleri">
+    <a href="#menu">Menü</a><a href="#mekan">Mekân</a><a href="#saatler">Saatler ve konum</a>
+  </nav>
+  <a class="dugme dugme-kucuk" href="#rezervasyon">Masa ayır</a>
+</header>
+
+<main id="icerik">
+  <section class="giris" id="giris">
+    <div class="giris-yazi">
+      <h1>Pencere önünde yerin hazır</h1>
+      <p>Beş masalı bir mahalle kafesi. Kahveyi siparişte çekiyoruz, açmayı her sabah burada pişiriyoruz. Kedi kalıcı, sen ne kadar istersen.</p>
+      <div class="dugmeler"><a class="dugme" href="#rezervasyon">Masa ayır</a><a class="metin-bag" href="#menu">Menüye bak</a></div>
+    </div>
+    <svg class="saksilar" viewBox="0 0 470 250" aria-hidden="true">
+      <g class="s-kirmizi"><use href="#sardunya" x="0" y="8" width="150" height="141"/></g><g style="--teneke:#2f6f8f"><use href="#teneke" x="22" y="124" width="107" height="126"/></g>
+      <g class="s-pembe"><use href="#sardunya" x="152" y="48" width="130" height="122"/></g><g style="--teneke:#c9203f"><use href="#teneke" x="176" y="148" width="86" height="102"/></g>
+      <use href="#cay" x="318" y="146" width="76" height="104"/>
+    </svg>
+    <svg class="pencere" viewBox="0 0 800 610" role="img" aria-label="Yeşil kepenkleri açık bir kafe penceresi; içeride siyah beyaz bir kedi, masa ve kahve fincanı">
+      <rect x="164" y="24" width="472" height="586" fill="#d99f1c"/>
+      <use href="#iceri" x="180" y="40" width="440" height="560"/>
+      <use href="#kedi" x="206" y="405" width="174" height="195"/>
+      <use href="#cerceve" x="180" y="40" width="440" height="560"/>
+      <g class="kanat kanat-sol"><use href="#kepenk" x="12" y="40" width="160" height="560"/></g>
+      <g class="kanat kanat-sag"><use href="#kepenk" x="628" y="40" width="160" height="560"/></g>
+      <g class="s-kirmizi"><use href="#sardunya" x="636" y="386" width="146" height="137"/></g><g style="--teneke:#fffdf6"><use href="#teneke" x="664" y="502" width="90" height="108"/></g>
+    </svg>
+    <div class="denizlik" aria-hidden="true"></div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="menu-bas"><h2>Rafta ne var?</h2><p>Kısa bir menü, çünkü hepsini biz yapıyoruz. Fırından çıkanlar bitince biter. Fiyatlar örnektir, TL cinsindendir.</p></div>
+    <div class="raflar">
+      <article>
+        <svg viewBox="0 0 240 140" aria-hidden="true">
+          <path d="M20 72h70l-8 68H28z" fill="#c67a2c"/><path d="M14 66h82v9H14z" fill="#e39a45"/><path d="M92 84 156 50" stroke="#5b2a17" stroke-width="9" stroke-linecap="round"/>
+          <ellipse cx="180" cy="134" rx="50" ry="6" fill="#2f6f8f"/><path d="M150 84h60v18q0 28-24 28h-12q-24 0-24-28z" fill="#fff" stroke="#2f6f8f" stroke-width="4"/><path d="M210 92q20-2 16 12-4 12-20 9" fill="none" stroke="#2f6f8f" stroke-width="5"/><path d="M152 86h56v7h-56z" fill="#5b2a17"/><g fill="#c9203f"><circle cx="180" cy="110" r="6"/><circle cx="166" cy="106" r="3"/><circle cx="194" cy="106" r="3"/></g>
+        </svg>
+        <h3>Kahve</h3>
+        <dl><div><dt>Türk kahvesi</dt><dd>90</dd></div><div><dt>Filtre kahve</dt><dd>110</dd></div><div><dt>Cortado</dt><dd>120</dd></div><div><dt>Latte</dt><dd>135</dd></div><div><dt>Soğuk demleme</dt><dd>140</dd></div></dl>
+      </article>
+      <article>
+        <svg viewBox="0 0 240 140" aria-hidden="true">
+          <use href="#cay" x="20" y="26" width="84" height="114"/>
+          <path d="M136 34h72l-8 106h-56z" fill="#cfe6e4"/><path d="M139 56h66l-6.500 80h-53z" fill="#f9d95e"/><path d="M178 60 200 4" stroke="#c9203f" stroke-width="6" stroke-linecap="round"/><circle cx="166" cy="86" r="16" fill="#fffdf6"/><circle cx="166" cy="86" r="12" fill="#f3b81f"/><path d="M166 74v24M154 86h24M158 78l16 16M174 78l-16 16" stroke="#fffdf6" stroke-width="2"/><path d="M150 46c-14-16-26-8-26-8 6 14 18 14 26 8zM152 44c-2-20 12-24 12-24 6 14-2 22-12 24z" fill="#2c7a4b"/>
+        </svg>
+        <h3>Çay ve soğuklar</h3>
+        <dl><div><dt>Demli çay</dt><dd>35</dd></div><div><dt>Adaçayı</dt><dd>70</dd></div><div><dt>Ev limonatası</dt><dd>110</dd></div><div><dt>Vişne şerbeti</dt><dd>100</dd></div><div><dt>Naneli ayran</dt><dd>60</dd></div></dl>
+      </article>
+      <article>
+        <svg viewBox="0 0 240 140" aria-hidden="true">
+          <path d="M8 132h108v8H8z" fill="#2f6f8f"/><ellipse cx="62" cy="106" rx="48" ry="26" fill="#c9772a"/><ellipse cx="62" cy="100" rx="46" ry="23" fill="#e39a45"/><ellipse cx="62" cy="100" rx="15" ry="7" fill="#9a5418"/><g stroke="#c9772a" stroke-width="4" stroke-linecap="round"><path d="M28 90q10 4 18 14M58 78q2 8-2 14M90 86q-8 4-14 10M88 114q-8-4-10-9M44 118q2-6 8-10"/></g><g fill="#fff3bf"><circle cx="36" cy="102" r="2"/><circle cx="50" cy="86" r="2"/><circle cx="76" cy="86" r="2"/><circle cx="96" cy="100" r="2"/><circle cx="66" cy="116" r="2"/></g>
+          <path d="M136 132h96v8h-96z" fill="#c9203f"/><path d="M144 100h80v32h-80z" fill="#f6d9a0"/><path d="M140 122h88l-6 10h-76z" fill="#c9772a"/><path d="M144 88h80v14h-80z" fill="#7a2440"/><g><path d="M150 88q0-24 14-28 14 4 14 28z" fill="#5a2a5c"/><path d="M155 88q0-15 9-18 9 3 9 18z" fill="#e8788a"/><path d="M190 88q0-24 14-28 14 4 14 28z" fill="#5a2a5c"/><path d="M195 88q0-15 9-18 9 3 9 18z" fill="#e8788a"/></g>
+        </svg>
+        <h3>Fırından</h3>
+        <dl><div><dt>Zeytinli açma</dt><dd>65</dd></div><div><dt>Peynirli poğaça</dt><dd>60</dd></div><div><dt>Portakallı kek</dt><dd>110</dd></div><div><dt>İncirli tart</dt><dd>150</dd></div><div><dt>Tahinli kurabiye</dt><dd>55</dd></div></dl>
+      </article>
+      <article>
+        <svg viewBox="0 0 240 140" aria-hidden="true">
+          <path d="M18 92h150l-14 40q-3 8-12 8H44q-9 0-12-8z" fill="#1d2a2a"/><path d="M164 98h66" stroke="#1d2a2a" stroke-width="12" stroke-linecap="round"/><ellipse cx="93" cy="92" rx="76" ry="22" fill="#33413f"/><ellipse cx="93" cy="91" rx="66" ry="17" fill="#d8402a"/><g fill="#fffdf6"><ellipse cx="68" cy="90" rx="25" ry="10"/><ellipse cx="118" cy="94" rx="24" ry="9"/></g><g fill="#f9c440"><ellipse cx="68" cy="88" rx="10" ry="6"/><ellipse cx="118" cy="92" rx="10" ry="6"/></g><g fill="#2c7a4b"><circle cx="93" cy="82" r="3"/><circle cx="42" cy="92" r="3"/><circle cx="96" cy="102" r="3"/><circle cx="140" cy="84" r="3"/></g><g fill="none" stroke="#113b2c" stroke-opacity=".3" stroke-width="5" stroke-linecap="round"><path d="M72 60q-10-12 0-24t0-22M108 60q-10-12 0-24t0-22"/></g>
+        </svg>
+        <h3>Kahvaltı, 13.00'e kadar</h3>
+        <dl><div><dt>Pencereönü tabağı</dt><dd>320</dd></div><div><dt>Sahanda menemen</dt><dd>210</dd></div><div><dt>Yumurtalı ekmek</dt><dd>190</dd></div><div><dt>Kaşarlı tost</dt><dd>170</dd></div><div><dt>Bal, kaymak, ekmek</dt><dd>180</dd></div></dl>
+      </article>
+    </div>
+  </section>
+
+  <section class="mekan" id="mekan">
+    <div class="mekan-yazi">
+      <h2>Masanı kendin seç</h2>
+      <p>Beş masanın beşi de başka. Birine dokun, rezervasyon mesajına ekleyelim.</p>
+      <fieldset>
+        <legend class="gizli">Masa seçimi</legend>
+        <label><input type="radio" name="masa" value="1" form="rez-form" data-ad="Köşe camı" data-kisi="2"><span class="no">1</span><span><b>Köşe camı</b> 2 kişilik. Sabah güneşi önce buraya vurur.</span></label>
+        <label><input type="radio" name="masa" value="2" form="rez-form" data-ad="Sardunyalı pencere" data-kisi="2" checked><span class="no">2</span><span><b>Sardunyalı pencere</b> 2 kişilik. Sokağı izlemek için, kedi dahil.</span></label>
+        <label><input type="radio" name="masa" value="3" form="rez-form" data-ad="Uzun masa" data-kisi="8"><span class="no">3</span><span><b>Uzun masa</b> 8 kişilik. Prizli, bilgisayarla gelenlere.</span></label>
+        <label><input type="radio" name="masa" value="4" form="rez-form" data-ad="Kitaplık yanı" data-kisi="4"><span class="no">4</span><span><b>Kitaplık yanı</b> 4 kişilik. İçerinin en sessiz köşesi.</span></label>
+        <label><input type="radio" name="masa" value="5" form="rez-form" data-ad="Avlu masası" data-kisi="4"><span class="no">5</span><span><b>Avlu masası</b> 4 kişilik. Asmanın altında, köpekler gelebilir.</span></label>
+      </fieldset>
+      <a class="dugme" href="#rezervasyon">Bu masayla devam et</a>
+    </div>
+    <svg class="plan" viewBox="20 16 690 606" aria-hidden="true">
+      <defs><pattern id="karo" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#fffdf6"/><path d="M0 0h20v20H0zM20 20h20v20H20z" fill="#f6ecd0"/></pattern></defs>
+      <rect x="470" y="30" width="230" height="500" rx="10" fill="#a9cf9b"/>
+      <rect x="30" y="30" width="440" height="500" fill="url(#karo)"/>
+      <!-- tezgâh -->
+      <path d="M44 44h270v64H108v96H44z" fill="#c9772a"/><path d="M44 44h270v14H44z" fill="#9a5418"/><rect x="130" y="66" width="62" height="32" rx="5" fill="#d9dcd4"/><circle cx="222" cy="82" r="11" fill="#fffdf6"/><circle cx="252" cy="82" r="11" fill="#fffdf6"/><circle cx="282" cy="82" r="11" fill="#e39a45"/>
+      <text x="126" y="136">Tezgâh</text>
+      <!-- kitaplık -->
+      <rect x="344" y="44" width="112" height="24" fill="#7a3d22"/><g><path d="M350 48h10v16h-10z" fill="#c9203f"/><path d="M362 48h8v16h-8z" fill="#f9c440"/><path d="M372 48h13v16h-13z" fill="#2f6f8f"/><path d="M387 48h8v16h-8z" fill="#fffdf6"/><path d="M397 48h12v16h-12z" fill="#2c7a4b"/><path d="M411 48h8v16h-8z" fill="#f29a94"/><path d="M421 48h12v16h-12z" fill="#f9c440"/><path d="M435 48h14v16h-14z" fill="#c9203f"/></g>
+      <!-- duvarlar, pencereler, kapılar -->
+      <path d="M30 30h440v500H30z" fill="none" stroke="#113b2c" stroke-width="16"/>
+      <path d="M470 236v76" stroke="#fffdf6" stroke-width="18"/><path d="M470 236h70A76 76 0 0 1 470 312" fill="#fffdf6" fill-opacity=".45" stroke="#113b2c" stroke-width="3"/>
+      <path d="M352 530h80" stroke="#cfe6e4" stroke-width="18"/><path d="M352 530v-76a78 78 0 0 1 78 76" fill="#fffdf6" fill-opacity=".6" stroke="#113b2c" stroke-width="3"/>
+      <g stroke="#69b3c4" stroke-width="10"><path d="M30 330v150M62 530h104M206 530h116"/></g>
+      <g class="s-kirmizi"><use href="#demet" x="206" y="536" width="36" height="36"/><use href="#demet" x="286" y="536" width="36" height="36"/></g><g class="s-pembe"><use href="#demet" x="246" y="538" width="36" height="36"/></g>
+      <text x="30" y="612">Örnek Sokak</text><text x="444" y="560" text-anchor="end">Giriş</text>
+      <!-- asma -->
+      <g opacity=".95"><use href="#yaprak" x="488" y="40" width="54" height="54"/><use href="#yaprak" x="530" y="34" width="62" height="62"/><use href="#yaprak" x="584" y="42" width="52" height="52"/><use href="#yaprak" x="628" y="38" width="60" height="60"/><use href="#yaprak" x="642" y="88" width="50" height="50"/><use href="#yaprak" x="640" y="132" width="54" height="54"/></g>
+      <text x="586" y="500" text-anchor="middle">Avlu</text>
+      <!-- masalar -->
+      <g class="masa" data-masa="1"><rect class="sandalye" x="66" y="352" width="44" height="22" rx="8"/><rect class="sandalye" x="66" y="456" width="44" height="22" rx="8"/><circle class="tabla" cx="88" cy="415" r="34"/><text x="88" y="425">1</text></g>
+      <g class="masa" data-masa="2"><rect class="sandalye" x="200" y="444" width="22" height="44" rx="8"/><rect class="sandalye" x="304" y="444" width="22" height="44" rx="8"/><circle class="tabla" cx="263" cy="466" r="34"/><text x="263" y="476">2</text></g>
+      <g class="masa" data-masa="3"><g class="sandalye"><rect x="156" y="222" width="34" height="20" rx="8"/><rect x="200" y="222" width="34" height="20" rx="8"/><rect x="244" y="222" width="34" height="20" rx="8"/><rect x="288" y="222" width="34" height="20" rx="8"/><rect x="156" y="320" width="34" height="20" rx="8"/><rect x="200" y="320" width="34" height="20" rx="8"/><rect x="244" y="320" width="34" height="20" rx="8"/><rect x="288" y="320" width="34" height="20" rx="8"/></g><rect class="tabla" x="146" y="248" width="186" height="66" rx="12"/><text x="239" y="291">3</text></g>
+      <g class="masa" data-masa="4"><g class="sandalye"><rect x="378" y="90" width="44" height="22" rx="8"/><rect x="378" y="196" width="44" height="22" rx="8"/><rect x="336" y="132" width="22" height="44" rx="8"/><rect x="442" y="132" width="18" height="44" rx="8"/></g><circle class="tabla" cx="400" cy="154" r="36"/><text x="400" y="164">4</text></g>
+      <g class="masa" data-masa="5"><g class="sandalye"><rect x="566" y="328" width="44" height="22" rx="8"/><rect x="566" y="438" width="44" height="22" rx="8"/><rect x="522" y="372" width="22" height="44" rx="8"/><rect x="632" y="372" width="22" height="44" rx="8"/></g><circle class="tabla" cx="588" cy="394" r="38"/><text x="588" y="404">5</text></g>
+    </svg>
+  </section>
+
+  <section class="rezervasyon" id="rezervasyon">
+    <div class="rez-sol">
+      <h2>Mesajın hazır, göndermesi kaldı</h2>
+      <form id="rez-form">
+        <label>Adın<input type="text" name="ad" autocomplete="given-name" maxlength="40"></label>
+        <label>Gün<select name="gun"></select></label>
+        <label>Saat<select name="saat"></select></label>
+        <label>Kaç kişi<select name="kisi" aria-describedby="kisi-not"></select></label>
+      </form>
+      <p id="kisi-not" class="kisi-not" aria-live="polite"></p>
+    </div>
+    <div class="rez-sag">
+      <div class="balon"><p id="mesaj">Merhaba, Pencereönü'nde masa ayırtmak istiyorum.</p></div>
+      <a class="dugme dugme-wp" id="wp" href="#wp-not">WhatsApp'tan gönder</a>
+      <p class="kucuk">Masan, biz yanıt verince ayrılmış olur.</p>
+      <p class="wp-not" id="wp-not" role="status"><span>Bu bir örnek site, mesaj gönderilmedi. Gerçek sitede bu düğme WhatsApp'ı hazır mesajla açar.</span></p>
+    </div>
+  </section>
+
+  <section class="saatler" id="saatler">
+    <div class="saat-yazi">
+      <h2>Kepenkler ne zaman açık?</h2>
+      <p class="durum" id="durum" hidden></p>
+      <table>
+        <caption class="gizli">Çalışma saatleri</caption>
+        <tr><th scope="row">Pazartesi</th><td>Kapalı</td></tr>
+        <tr><th scope="row">Salı – Cuma</th><td>08.00 – 21.00</td></tr>
+        <tr><th scope="row">Cumartesi, Pazar</th><td>09.00 – 22.00</td></tr>
+      </table>
+      <h3>Nasıl gelirsin?</h3>
+      <address>Örnek Mahallesi, Örnek Sokak No: 00<br>Telefon: 0 (5xx) xxx xx xx<br>E-posta: merhaba@ornek.example</address>
+      <p class="kucuk">Adres, telefon, e-posta ve kroki örnek veridir.</p>
+    </div>
+    <svg class="kroki" viewBox="0 0 640 520" role="img" aria-label="Örnek kroki: Pencereönü, Örnek Sokak ile Deneme Caddesi'nin köşesinde, parkın karşısında">
+      <rect width="640" height="520" rx="14" fill="#1d5440"/>
+      <g fill="#2a6a52"><path d="M0 14Q0 0 14 0h196v150L0 186zM270 0h356q14 0 14 14v62L270 139z"/><path d="M0 246 210 210v130L0 372zM0 432l210-32v120H14q-14 0-14-14z"/><path d="M450 170l190-32v122l-190 30zM450 350l190-30v186q0 14-14 14H450z"/></g>
+      <path d="M270 200l122-20v120l-122 20z" fill="#f9c440"/>
+      <path d="M270 380l122-20v160H270z" fill="#2c7a4b"/><g fill="#58a56b"><circle cx="304" cy="418" r="17"/><circle cx="350" cy="404" r="20"/><circle cx="316" cy="470" r="22"/><circle cx="364" cy="466" r="16"/></g>
+      <g fill="#fffdf6" font-size="21"><text transform="translate(20 222) rotate(-9.700)">Deneme Caddesi</text><text transform="translate(20 410) rotate(-8.500)">Örnek Sokak</text><text transform="translate(233 26) rotate(90)">Çınar Yokuşu</text><text x="331" y="512" text-anchor="middle">Park</text></g>
+      <g class="s-kirmizi"><use href="#demet" x="286" y="190" width="88" height="88"/></g>
+      <text x="331" y="296" text-anchor="middle" font-size="18" font-weight="700" fill="#113b2c" transform="rotate(-9 331 296)">Pencereönü</text>
+    </svg>
+  </section>
+</main>
+
+<footer>
+  <svg class="gece" viewBox="0 0 800 610" aria-hidden="true">
+    <rect x="164" y="24" width="472" height="586" fill="#07231a"/>
+    <use href="#iceri" x="180" y="40" width="440" height="560"/><use href="#kedi" x="206" y="405" width="174" height="195"/><use href="#cerceve" x="180" y="40" width="440" height="560"/>
+    <use href="#kepenk" x="12" y="40" width="160" height="560"/><use href="#kepenk" x="628" y="40" width="160" height="560"/>
+  </svg>
+  <div class="denizlik" aria-hidden="true"></div>
+  <div class="alt"><p class="marka">Pencereönü</p><p>Örnek çalışma, kurgusal işletme · Synasit</p><a href="#giris">Başa dön</a></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
